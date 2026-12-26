@@ -38,6 +38,31 @@ Building practical **AI agent systems**, **automation tools**, **quant research 
 
 ---
 
+## 📚 All Public Repositories / 全部公开仓库
+
+| Repository | Focus | Stack |
+|---|---|---|
+| [**ai-goofish-smart-monitor**](https://github.com/Hygge8/ai-goofish-smart-monitor) | 闲鱼多任务实时监控与智能通知 | Python · Playwright · Docker |
+| [**ai-job-search**](https://github.com/Hygge8/ai-job-search) | AI 辅助求职与岗位管理工具 | TypeScript · AI |
+| [**daily_stock_analysis**](https://github.com/Hygge8/daily_stock_analysis) | 每日股票分析与量化研究 | Python · LLM · Quant |
+| [**DiamondFrenzy-Web**](https://github.com/Hygge8/DiamondFrenzy-Web) | HTML5 Canvas 复古冒险解谜游戏 | JavaScript · Canvas · Docker |
+| [**hadoop-rental-system**](https://github.com/Hygge8/hadoop-rental-system) | Hadoop 物品租赁系统毕业设计 | Java · Hadoop · MySQL |
+| [**HealthMi**](https://github.com/Hygge8/HealthMi) | 小米健康数据同步至 Apple HealthKit | Swift · SwiftUI · HealthKit |
+| [**Hygge8**](https://github.com/Hygge8/Hygge8) | 个人主页与项目索引 | Markdown · GitHub |
+| [**my-graduation-project**](https://github.com/Hygge8/my-graduation-project) | Java Web 毕业设计项目集合 | Java · Spring Boot |
+| [**nofx-custom**](https://github.com/Hygge8/nofx-custom) | 定制化智能交易系统 | Go · React · TypeScript |
+| [**novel-to-comic-ai**](https://github.com/Hygge8/novel-to-comic-ai) | 小说转漫画生成与分镜预览 | Python · FastAPI · Gemini |
+| [**olist-ecommerce-data**](https://github.com/Hygge8/olist-ecommerce-data) | Olist 电商数据集与校验工具 | Python · Dataset |
+| [**PC-Voice-Assist**](https://github.com/Hygge8/PC-Voice-Assist) | 桌面智能语音控制助手 | Python · OpenAI · Voice |
+| [**picture-book-lending-system**](https://github.com/Hygge8/picture-book-lending-system) | 儿童绘本借阅管理系统 | Java · Spring Boot · Thymeleaf |
+| [**springboot-children-book-library**](https://github.com/Hygge8/springboot-children-book-library) | Spring Boot 儿童图书馆系统 | Java · Spring Boot · MySQL |
+| [**stock-agent-center**](https://github.com/Hygge8/stock-agent-center) | 多智能体股票研究调度中心 | Python · Multi-Agent · Docker |
+| [**UZI-Skill**](https://github.com/Hygge8/UZI-Skill) | AI 技能与量化自动化工具集 | Python · AI Agent · Automation |
+
+仓库元数据、主题标签与安全入口已同步整理，方便访客按技术方向浏览项目。
+
+---
+
 ## 🛠️ Tech Stack / 技术栈
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
